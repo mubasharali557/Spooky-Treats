@@ -1,0 +1,21 @@
+        static readonly int[] TunedTargets =
+        {
+            5900, 5350, 7100, 9000, 8000, 8050, 6000, 8700, 8050, 10850,
+            13400, 10050, 5900, 14950, 5150, 8100, 10650, 16700, 11050, 13850,
+            10150, 19000, 8600, 8150, 5250, 11900, 12650, 10500, 9850, 12100,
+            9550, 9600, 8400, 6600, 9250, 14650, 8500, 11000, 12100, 14600,
+            11350, 11900, 8100, 9450, 8250, 15200, 10000, 12800, 12600, 12350,
+        };
+        static readonly int[][] TunedObjectiveCounts =
+        {
+            new int[] {  }, new int[] {  }, new int[] {  }, new int[] { 30 }, new int[] {  },
+            new int[] { 30 }, new int[] {  }, new int[] {  }, new int[] { 25 }, new int[] { 25, 25 },
+            new int[] {  }, new int[] { 30 }, new int[] {  }, new int[] { 35, 35 }, new int[] {  },
+            new int[] { 25 }, new int[] {  }, new int[] {  }, new int[] { 25 }, new int[] { 30, 30 },
+            new int[] {  }, new int[] { 35 }, new int[] {  }, new int[] { 20 }, new int[] { 15, 15 },
+            new int[] {  }, new int[] { 20 }, new int[] {  }, new int[] { 20 }, new int[] { 20, 20 },
+            new int[] {  }, new int[] { 20 }, new int[] {  }, new int[] { 10, 10 }, new int[] { 15 },
+            new int[] {  }, new int[] { 15 }, new int[] { 20, 20 }, new int[] {  }, new int[] { 25, 20 },
+            new int[] { 20 }, new int[] { 15, 15 }, new int[] {  }, new int[] { 15 }, new int[] { 15, 15 },
+            new int[] { 20, 20 }, new int[] { 15 }, new int[] { 15, 15 }, new int[] { 15, 15 }, new int[] { 20, 15, 15 },
+        };

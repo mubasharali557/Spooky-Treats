@@ -1,0 +1,24 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# compiled helper tools (rebuilt from source by their build scripts)
+*.exe
+*.pdb
+
+# Unity generated folders
+SpookyTreatsUnity/Library/
+SpookyTreatsUnity/Temp/
+SpookyTreatsUnity/Obj/
+SpookyTreatsUnity/Logs/
+SpookyTreatsUnity/UserSettings/
+SpookyTreatsUnity/Build/
+SpookyTreatsUnity/Builds/
+
+# local files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
